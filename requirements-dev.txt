@@ -1,0 +1,14 @@
+#開発環境のみに含める
+-r requirements.txt
+
+alembic==1.17.2
+# Testing
+pytest==7.4.2
+pytest-asyncio==0.21.0
+httpx==0.28.1
+requests==2.31.0
+
+# Code formatting & linting
+black==25.11.0
+isort==7.0.0
+flake8==7.3.0

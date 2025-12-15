@@ -1,0 +1,55 @@
+{
+  "name": "api-container",
+  "service": "api",
+  "workspaceFolder": "/app",
+  "dockerComposeFile": "../../docker-compose.yml",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "aaron-bond.better-comments",
+        "ms-azuretools.vscode-containers",
+        "ms-azuretools.vscode-docker",
+        "docker.docker",
+        "usernamehw.errorlens",
+        "ms-ceintl.vscode-language-pack-ja",
+        "pkief.material-icon-theme",
+        "formulahendry.vscode-mysql",
+        "esbenp.prettier-vscode",
+        "ms-python.vscode-pylance",
+        "ms-python.python",
+        "ms-python.vscode-python-envs",
+        "ms-python.black-formatter",
+        "ms-python.isort",
+        "ms-python.flake8",
+        "kevinrose.vsc-python-indent",
+        "Python Type Hint",
+        "rangav.vscode-thunder-client"
+      ],
+
+      "settings": {
+        // PrettierはPython以外のファイル用
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+
+        // Python用設定
+        "[python]": {
+          "editor.defaultFormatter": "ms-python.black-formatter",
+          "editor.formatOnSave": true
+        },
+        "editor.codeActionsOnSave": {
+          "source.organizeImports": "explicit"
+        },
+        "python.formatting.provider": "black",
+        "python.formatting.blackPath": "/usr/local/bin/black",
+        "isort.args": ["--profile", "black"],
+        "python.linting.enabled": true,
+        "python.linting.lintOnSave": true,
+        "python.linting.pylintEnabled": false,
+        "python.linting.flake8Enabled": true
+      }
+    }
+  }
+}
